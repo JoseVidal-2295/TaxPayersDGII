@@ -9,6 +9,10 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxPayers.Core", "src\TaxPa
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxPayers.Api", "src\TaxPayers.Api\TaxPayers.Api.csproj", "{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{E757D2AE-CE6E-4124-AE4D-F37DEC9BCB54}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxPayers.Tests", "tests\TaxPayers.Tests\TaxPayers.Tests.csproj", "{C2A2668D-D4C4-45D6-920E-DE53554923E6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,11 +27,16 @@ Global
 		{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2A2668D-D4C4-45D6-920E-DE53554923E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2A2668D-D4C4-45D6-920E-DE53554923E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2A2668D-D4C4-45D6-920E-DE53554923E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2A2668D-D4C4-45D6-920E-DE53554923E6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
+		{C2A2668D-D4C4-45D6-920E-DE53554923E6} = {E757D2AE-CE6E-4124-AE4D-F37DEC9BCB54}
 		{4BBCC3AF-6BBF-431E-80F5-AC6899BF8480} = {18B5A263-2B83-49C0-9DEA-E57B83975BB7}
 		{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F} = {18B5A263-2B83-49C0-9DEA-E57B83975BB7}
 	EndGlobalSection
