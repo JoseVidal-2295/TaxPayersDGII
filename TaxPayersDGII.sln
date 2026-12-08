@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34322.80
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{18B5A263-2B83-49C0-9DEA-E57B83975BB7}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxPayers.Core", "src\TaxPayers.Core\TaxPayers.Core.csproj", "{4BBCC3AF-6BBF-431E-80F5-AC6899BF8480}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxPayers.Api", "src\TaxPayers.Api\TaxPayers.Api.csproj", "{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4BBCC3AF-6BBF-431E-80F5-AC6899BF8480}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BBCC3AF-6BBF-431E-80F5-AC6899BF8480}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BBCC3AF-6BBF-431E-80F5-AC6899BF8480}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BBCC3AF-6BBF-431E-80F5-AC6899BF8480}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4BBCC3AF-6BBF-431E-80F5-AC6899BF8480} = {18B5A263-2B83-49C0-9DEA-E57B83975BB7}
+		{16C2FAC8-15CD-4F7C-A7D0-032E0C6CE22F} = {18B5A263-2B83-49C0-9DEA-E57B83975BB7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A724853C-A393-4AB4-8539-B5E1B97DA295}
+	EndGlobalSection
+EndGlobal
